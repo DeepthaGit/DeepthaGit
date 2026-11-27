@@ -1,11 +1,18 @@
-# Deeptha Parinda
+<p align="center">
+  <img src="./download.jpg" width="736" alt="Two hands reaching toward each other">
+</p>
 
-I'm an independent futures trader from Sri Lanka. I build C# tools to study order flow in CME Nasdaq-100 futures (NQ).
+<h1 align="center">Deeptha Parinda</h1>
 
-## Current project
+<p align="center"><strong>FXC TiTaN</strong></p>
 
-**PLCM — Passive Liquidity Control Monitor** · Private project
+<p align="center">
+  I trade futures and build tools to study order flow and liquidity.<br>
+  My interests include market microstructure, options flow, and probability.
+</p>
 
-I'm developing an ATAS X indicator that uses market-by-order (MBO) data from Rithmic to track how resting orders are added, modified, and cancelled.
-
-My current work focuses on live data validation, replay, and event-processing benchmarks.
+<p align="center">
+  <a href="https://www.tiktok.com/@fxc_titan">TikTok</a> ·
+  <a href="https://www.facebook.com/deepthaparinda">Facebook</a> ·
+  <a href="https://x.com/deeptha_parinda">X</a>
+</p>
